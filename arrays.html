@@ -1,0 +1,51 @@
+<script>
+
+    // Array Methods using Arrow Functions
+
+const numbers = [10, 20, 30, 40, 50];
+
+console.log(`Original Array: ${numbers}`);
+
+// map()
+const doubled = numbers.map(num => num * 2);
+console.log(`map() - Doubled Values: ${doubled}`);
+
+// filter()
+const greaterThanTwenty = numbers.filter(num => num > 20);
+console.log(`filter() - Values Greater Than 20: ${greaterThanTwenty}`);
+
+// reduce()
+const total = numbers.reduce((sum, num) => sum + num, 0);
+console.log(`reduce() - Sum of Array: ${total}`);
+
+
+// Object Methods
+
+const student = {
+    name: "Ganesh",
+    age: 22,
+    course: "JavaScript"
+};
+
+// Destructuring
+const { name, age, course } = student;
+
+console.log(`Name: ${name}`);
+console.log(`Age: ${age}`);
+console.log(`Course: ${course}`);
+
+// Object.keys()
+const keys = Object.keys(student);
+console.log(`Object.keys(): ${keys}`);
+
+// Object.values()
+const values = Object.values(student);
+console.log(`Object.values(): ${values}`);
+
+// Object.entries()
+const entries = Object.entries(student);
+
+entries.forEach(([key, value]) =>
+    console.log(`${key} : ${value}`)
+);
+</script>
